@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="SNAP.CSS">
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.11/lib/p5.js"></script>
+    <script src="https://unpkg.com/ml5@1/dist/ml5.js"></script>
+</head>
+<body>
+  <div class="left">
+        <label class="card upload-card">
+             <img src="shin.jpeg"> <br>
+            <input type="file" accept="image/*" onchange="uploadFilter(event)">
+
+        </label>
+        <div class="card" onclick="selectFilter('cat.jpeg')">
+            <img src="cat.jpeg">
+            
+        </div>
+        <div class="card" onclick="selectFilter('OIP.jpeg')">
+            <img src="OIP.jpeg" >
+            
+        </div>
+         <div class="card" onclick="selectFilter('h.jpeg')">
+            <img src="h.jpeg">
+            
+        </div>
+    </div>
+    <div class="right">
+        <div id="canvas-holder">
+
+        </div>
+        <button onclick="capturePhoto()">capture</button>
+
+    </div>
+    <script src="SNAP.JS"></script>  
+</body>
+</html>
